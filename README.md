@@ -135,6 +135,11 @@ Outside work, I enjoy film writing and mentoring.
 ## 05 / Contribution landscape
 
 <img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D view of GitHub contribution activity" />
+
+<div align="center">
+  <img src="assets/build-pulse.svg" width="444" alt="Build Pulse: highest and current GitHub contribution streaks" />
+</div>
+
 <!--
 <div align="center">
   <a href="https://github.com/Siddhubn/Siddhubn/actions/workflows/profile-visuals.yml"><img src="assets/refresh-chart.svg" width="252" height="38" alt="Refresh in GitHub Actions" /></a>
