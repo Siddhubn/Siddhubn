@@ -135,12 +135,13 @@ Outside work, I enjoy film writing and mentoring.
 ## 05 / Contribution landscape
 
 <img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D view of GitHub contribution activity" />
-
+<!--
 <div align="center">
   <a href="https://github.com/Siddhubn/Siddhubn/actions/workflows/profile-visuals.yml"><img src="assets/refresh-chart.svg" width="252" height="38" alt="Refresh in GitHub Actions" /></a>
   <br />
   <sub>In Actions, choose <strong>Run workflow</strong> on <code>main</code> to refresh manually.</sub>
 </div>
+-->
 
 <div align="center">
   <img src="assets/footer.svg" width="100%" alt="Leave it lighter than you found it." />
