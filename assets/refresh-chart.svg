@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="252" height="38" viewBox="0 0 252 38" role="img" aria-labelledby="title">
+  <title id="title">Refresh in GitHub Actions</title>
+  <rect x="0.75" y="0.75" width="250.5" height="36.5" rx="9" fill="#171122" stroke="#9A7CC8" stroke-width="1.5"/>
+  <path d="M28 17a6 6 0 1 0 .3 4.3M28 12v5h-5" fill="none" stroke="#D3B8FF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/>
+  <text x="40" y="24" fill="#F4EBFF" font-size="14" font-weight="650" font-family="system-ui,sans-serif">Refresh in GitHub Actions</text>
+  <path d="M232 15h5v5m0-5-6 6" fill="none" stroke="#D3B8FF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+</svg>
