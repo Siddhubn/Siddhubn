@@ -19,6 +19,13 @@ jobs:
     permissions:
       contents: read
     steps:
+      - name: Check out the streak generator
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: scripts/build-pulse.py
+
       - name: Prepare output directories
         run: mkdir -p assets profile-3d-contrib
 
@@ -36,6 +43,13 @@ jobs:
             assets/snake-light.svg?color_snake=%230D9488&color_dots=%23ebedf0,%23b4e5df,%2375cfc3,%2334a99c,%230f766e
             assets/snake-dark.svg?palette=github-dark&color_snake=%235eead4
 
+      - name: Generate Build Pulse streak card
+        id: build-pulse
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/build-pulse.py
+
       - name: Collect generated SVGs
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
@@ -46,6 +60,7 @@ jobs:
             profile-3d-contrib/profile-night-rainbow.svg
             assets/snake-light.svg
             assets/snake-dark.svg
+            assets/build-pulse.svg
 
   publish:
     needs: generate
@@ -75,6 +90,11 @@ jobs:
             test -s "$RUNNER_TEMP/profile-visuals/$file"
             cp -- "$RUNNER_TEMP/profile-visuals/$file" "$file"
           done
+          streak_asset=assets/build-pulse.svg
+          if test -s "$RUNNER_TEMP/profile-visuals/$streak_asset"; then
+            cp -- "$RUNNER_TEMP/profile-visuals/$streak_asset" "$streak_asset"
+            files+=("$streak_asset")
+          fi
           git add -- "${files[@]}"
           if git diff --cached --quiet; then
             echo 'No visual changes.'
