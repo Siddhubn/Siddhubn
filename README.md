@@ -1,39 +1,34 @@
-<!-- Siddhubn | Engineering Console -->
+<!-- Siddhubn | Constraint Mode -->
 <div align="center">
-  <img src="assets/hero.svg" width="100%" alt="Siddharth B N | Software Development Engineer | Bengaluru, India" />
-  <br />
+  <img src="assets/hero.svg" width="100%" alt="Siddharth B N, Bengaluru, India. Constraint Mode: start with what you have." />
+</div>
+
+<div align="center">
   <a href="https://sdrhbn.netlify.app/"><img src="https://img.shields.io/badge/PORTFOLIO-101E2C?style=for-the-badge&logo=netlify&logoColor=5EEAD4" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/siddharth-b-n/"><img src="https://img.shields.io/badge/LINKEDIN-101E2C?style=for-the-badge&logo=linkedin&logoColor=93C5FD" alt="LinkedIn" /></a>
   <a href="mailto:sdrh.bn@gmail.com"><img src="https://img.shields.io/badge/EMAIL-101E2C?style=for-the-badge&logo=gmail&logoColor=FCA5A5" alt="Email" /></a>
   <a href="https://github.com/Siddhubn?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-101E2C?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Repositories" /></a>
-  <p><a href="#01--about">About</a> · <a href="#02--engineering-stack">Stack</a> · <a href="#03--experience">Experience</a> · <a href="#04--project-lab">Projects</a> · <a href="#05--contribution-landscape">Activity</a></p>
 </div>
 
-## 01 / About
+## 01 / Experience
 
-I'm **Siddharth B N**, a Software Development Engineer at **Xcelerator** in Bengaluru. I graduated in July 2026 with a B.E. in Computer Science and Engineering (Data Science) from Atria Institute of Technology, affiliated with VTU.
+**Software Development Engineer · Xcelerator**\
+`Sep 2026 - Present`\
+Previously SDE Intern, `May to Aug 2026`
 
-I like working across the application stack, especially when a problem involves APIs, databases, application performance or AI. What interests me most is the gap between a working demo and software that can actually be used and maintained in production.
+Build and maintain production services, ship integrations and handle data migrations. I use logs and metrics to diagnose failures and prefer database changes I can roll back.
 
-**How I work:** Understand the problem first, keep database changes reversible, debug with evidence, and design for deployment and maintenance.
+**AI Engineering and Automation Intern · LearnersByte**\
+`Feb to May 2026`
 
-<details>
-<summary><b>Developer snapshot</b></summary>
+Built multi-step workflows that connect model prompts with external APIs.
 
-```yaml
-role: Software Development Engineer
-base: Bengaluru, India
-degree: B.E. CSE (Data Science)
-cgpa: 7.83 / 10
-focus: Backend, Full-stack, AI
-exploring: Voice AI, Infrastructure
-```
+**Co-Founder & Development Team Lead · Cybersecurity Club, Atria IT**\
+`Oct 2024 - Nov 2025`
 
-</details>
+Led the development team behind campus events and security challenges.
 
 ## 02 / Engineering stack
-
-<img src="assets/engineering.svg" width="100%" alt="Build web interfaces, connect APIs and AI, persist data, operate infrastructure" />
 
 | Domain | Tools and technologies |
 | :--- | :--- |
@@ -45,99 +40,56 @@ exploring: Voice AI, Infrastructure
 | **AI & automation** | RAG, embeddings, semantic search, Gemini, Ollama, ElevenLabs, n8n, MCP |
 | **Security & analysis** | Postman, Wireshark, Nmap, Burp Suite, Power BI, Pandas, NumPy |
 
-## 03 / Experience
+## 03 / Project lab
 
-**Software Development Engineer · Xcelerator**\
-`Sep 2026 - Present` · Previously SDE Intern, `May 2026 - Aug 2026`
-
-- Develop and maintain web applications and backend services using Go, Next.js, TypeScript and PostgreSQL.
-- Work with REST APIs, database schemas, authentication, authorization, external integrations and asynchronous processing.
-- Investigate production failures, database connection management and application performance; contribute to deployments, testing and data migration.
-
-**AI Engineering and Automation Intern · LearnersByte**\
-`Feb 2026 - May 2026`
-
-Worked with LLMs, prompt engineering, API integration and n8n to build multi-step AI and automation workflows.
-
-**Co-Founder & Development Team Lead · Cybersecurity Club, Atria IT**\
-`Oct 2024 - Nov 2025`
-
-Led development of cybersecurity event platforms and CTF challenges, covering web security, OSINT, steganography and digital forensics.
-
-## 04 / Project lab
-
-A selection of independent builds, academic projects and experiments. Some are prototypes or local deployments rather than public production services.
+Independent builds, academic projects and experiments.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**`01 / VOICE + DATA`**
-
 ### [The Talking Database](https://github.com/Siddhubn/Talk-to-DB)
 
-A voice-driven database CRUD prototype, with primary-key constraints and delete confirmation. The demo uses a seeded PostgreSQL dataset across seven related tables.
-
-`Python` `Neon` `Gemini` `ElevenLabs`
+Manage records by voice in a seven-table demo. Identify each record by its primary key and confirm before deleting it.
 
 </td>
 <td width="50%" valign="top">
 
-**`02 / RETRIEVAL + AI`**
-
 ### [Legal Case Compass](https://github.com/Siddhubn/Legal-Case-Compass)
 
-A hybrid RAG system for retrieving Indian legal judgments, finding relevant precedents and producing source-grounded summaries. Supports local LLM inference.
-
-`Python` `ChromaDB` `Ollama` `Gemini`
+Finds relevant Indian court precedents and summarizes judgments with sources. Can run with a local model. The project abstract was accepted at SJIM Utkarsh 2026.
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**`03 / DATABASE INFRASTRUCTURE`**
-
 ### Self-hosted Neon
 
-An experiment in running Neon's open-source PostgreSQL infrastructure locally, including compute, storage, tenant and timeline management.
-
-`Linux` `Neon` `PostgreSQL`
+An experiment in running database compute and storage locally, including tenant and timeline management.
 
 </td>
 <td width="50%" valign="top">
-
-**`04 / WEB SECURITY`**
 
 ### [QRglyph](https://github.com/Siddhubn/QRglyph)
 
 A QR generation and scanning tool that inspects links, flags shortened URLs and checks potential phishing or malicious destinations.
 
-`Flask` `Safe Browsing API` `Docker`
-
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**`05 / EVENT ENGINEERING`**
-
 ### TEDxAtriaIT Ticketing
 
 Registration, QR ticket generation and participant verification for a TEDx event.
 
-`Django` `React` `PostgreSQL`
-
 </td>
 <td width="50%" valign="top">
-
-**`06 / LOCAL NETWORKS`**
 
 ### SynkGrid
 
 A LAN-first messaging and file-sharing prototype. Peer discovery and local server components are the initial focus.
-
-`Python` `Django` `Tkinter` `Zeroconf`
 
 </td>
 </tr>
@@ -149,63 +101,22 @@ A LAN-first messaging and file-sharing prototype. Peer discovery and local serve
 
 | Project | Focus |
 | :--- | :--- |
-| Shopper | Retail operations backend using Spring Boot, JPA and PostgreSQL. |
-| [PARKit](https://github.com/Siddhubn/PARKit) | Parking reservations, authentication and slot availability using Django. |
-| SNAPSpace | Image uploads, media handling and gallery UI using Flask. |
-| INTRUVERSE / HACKTRACE | Cybersecurity challenges and OSINT learning platforms. |
-| India Population Dashboard | Demographic data analysis and visualization using Power BI. |
+| Shopper | Retail operations backend for managing mall administrator records. |
+| [PARKit](https://github.com/Siddhubn/PARKit) | Parking reservations and slot availability. |
+| SNAPSpace | Image uploads, media handling and gallery UI. |
+| INTRUVERSE / HACKTRACE | Practice platforms for web security, OSINT, steganography and digital forensics. |
+| India Population Dashboard | Explores demographic patterns across India. |
 
 </details>
 
-<p align="center"><a href="https://github.com/Siddhubn?tab=repositories"><b>Explore public repositories →</b></a> &nbsp; · &nbsp; <a href="https://sdrhbn.netlify.app/">View portfolio</a></p>
+## 04 / Education & milestones
 
-## 05 / Contribution landscape
-
-A 3D view of GitHub contribution activity, refreshed by GitHub Actions.
-
-<div align="center">
-  <img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D GitHub contribution landscape" />
-</div>
-
-<details>
-<summary><b>Contribution replay / animated snake</b></summary>
-<br />
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/snake-light.svg" />
-    <img src="assets/snake-light.svg" width="100%" alt="Animated GitHub contribution snake" />
-  </picture>
-</div>
-</details>
-
-<p align="center"><a href="https://github.com/Siddhubn">View my live GitHub activity →</a></p>
-
-## 06 / Beyond the editor
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**Education & training**
-
-- B.E. CSE (Data Science), Atria Institute of Technology, VTU. July 2026, CGPA 7.83/10.
-- CySecK at IISc Bengaluru: 180+ hours of hands-on cybersecurity training.
-- TNS India Foundation: Java full-stack development.
-
-</td>
-<td width="50%" valign="top">
-
-**Research & milestones**
-
-- Legal Case Compass abstract accepted at SJIM Utkarsh 2026.
-- Published an initial survey analysis of a bus ticketing dataset.
+- **B.E. in Computer Science and Engineering (Data Science)** · Atria Institute of Technology (VTU), July 2026 · CGPA: **7.83/10**
+- **CySecK at IISc** · 180+ hours of hands-on cybersecurity training.
+- **TNS India Foundation** · Full-stack development training.
+- Published *An Initial Survey Analysis on Bus Ticketing Dataset*.
 - Runner-up at an inter-collegiate project expo.
 - Supported technical operations and video production for a 100k+ subscriber educational channel.
-
-</td>
-</tr>
-</table>
 
 <details>
 <summary><b>Selected certifications</b></summary>
@@ -219,16 +130,12 @@ A 3D view of GitHub contribution activity, refreshed by GitHub Actions.
 
 </details>
 
-## 07 / Let's connect
+Outside work, I enjoy film writing and mentoring.
 
-If you're working on something interesting involving backend systems, databases, applied AI or practical developer tools, I'd be happy to hear about it. Away from the editor, I enjoy film writing, mentoring and experimenting with new technologies.
+## 05 / Contribution landscape
+
+<img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D view of GitHub contribution activity" />
 
 <div align="center">
-  <a href="https://sdrhbn.netlify.app/">Portfolio</a> &nbsp; / &nbsp;
-  <a href="https://www.linkedin.com/in/siddharth-b-n/">LinkedIn</a> &nbsp; / &nbsp;
-  <a href="mailto:sdrh.bn@gmail.com">Email</a> &nbsp; / &nbsp;
-  <a href="https://github.com/Siddhubn">GitHub</a>
-  <br /><br />
-  <img src="assets/footer.svg" width="100%" alt="Build something that matters" />
-  <sub>© 2026 Siddharth B N. Original profile content: all rights reserved. Individual projects and third-party tools retain their respective licenses.</sub>
+  <img src="assets/footer.svg" width="100%" alt="Leave it lighter than you found it." />
 </div>
